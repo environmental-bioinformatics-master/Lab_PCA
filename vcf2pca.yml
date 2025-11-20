@@ -1,0 +1,9 @@
+name: pca_lab
+channels:
+  - conda-forge
+  - anaconda
+  - defaults
+dependencies:
+  - r-base
+  - zlib>1.2.3
+  - r-ggplot2
